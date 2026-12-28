@@ -1,22 +1,22 @@
 <p align="center">
-  <a href="https://cripay.app"><img src="https://cripay.app/icon.svg" width="72" alt="Cripay"></a>
+  <a href="https://cripay.app/?utm_source=github&utm_campaign=bio"><img src="https://cripay.app/icon.svg" width="72" alt="Cripay"></a>
 </p>
 
 <h3 align="center">Accept crypto straight to your wallet.</h3>
 
 <p align="center">
-  <a href="https://cripay.app">Website</a> ·
+  <a href="https://cripay.app/?utm_source=github&utm_campaign=bio">Website</a> ·
   <a href="https://cripay.app/developers">Developers</a> ·
   <a href="https://api.cripay.app/docs">API reference</a> ·
   <a href="https://cripay.app/pricing">Pricing</a> ·
   <a href="https://x.com/cripayapp">X</a>
 </p>
 
-Cripay is a crypto payment gateway for merchants and developers. Take USDT, USDC and BTC with a payment link, a QR code, an embeddable checkout or a REST API. With your own payout wallet on a network, each payment goes straight there.
+Cripay is a crypto payment gateway: get paid in USDT, USDC and BTC with a link, a QR code or an API, straight to your own wallet, for 0.5% per payment. Merchants and developers can also use an embeddable checkout. On a network where you have no wallet of your own, a payment can go to your Cripay Wallet, which is custodial.
 
-**Networks:** USDT and USDC on Solana, BNB Chain, Polygon, Arbitrum, Optimism, Ethereum and Avalanche · USDT on Tron and Plasma · USDC on Base · BTC on Bitcoin.
+**Networks:** USDT, USDC, BTC and other coins on 33 networks, including Solana, BNB Chain, Polygon, Arbitrum, Optimism, Ethereum, Avalanche, Tron, Base, TON and Bitcoin. Full list: [api.cripay.app/v1/currencies](https://api.cripay.app/v1/currencies).
 
-**Pricing:** 0.5% of what each payment receives, from a prepaid fee balance. No monthly fee, no minimum, no KYC. No Cripay fee or surcharge for the payer.
+**Pricing:** 0.5% of what each payment receives, from a prepaid fee balance. No monthly fee, no minimum. No Cripay fee or surcharge for the payer; the checkout may ask for a few cents more to tell open payments apart.
 
 ### Build with Cripay
 
