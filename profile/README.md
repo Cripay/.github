@@ -4,6 +4,8 @@
 
 <h3 align="center">Accept crypto straight to your wallet.</h3>
 
+<p align="center">A crypto payment gateway for USDT, USDC and Bitcoin payments, with an API, plugins for WooCommerce and other platforms, and a crypto swap widget for your site.</p>
+
 <p align="center">
   <a href="https://cripay.app/?utm_source=github&utm_campaign=bio">Website</a> ·
   <a href="https://cripay.app/developers">Developers</a> ·
